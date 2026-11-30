@@ -56,7 +56,7 @@ Every project here follows the same rules: public or synthetic data with its lic
     <tr><td colspan="3"><b>Colombian economy and markets</b></td></tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/dollar-news/"><b>Does news move the dollar?</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
-      <td>348,000 financial-press headlines, word by word and with a multilingual language model, plus ten years of international news. No word survives a multiple-testing correction or a shuffled-date placebo; at one day, only the rate's own history helps.</td>
+      <td>A language model reads 264,000 Colombian financial-press headlines and detects 17 kinds of event. Presidential elections move the peso 4.3 times as much as a normal day; most other news, including central bank decisions and rating changes, does not.</td>
       <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-NLP-4B5563?style=flat-square" alt="NLP"/> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/><br/><sub><a href="https://github.com/Forero25/dolar-noticias">code</a></sub></td>
     </tr>
     <tr>
@@ -106,12 +106,16 @@ Every project here follows the same rules: public or synthetic data with its lic
       <td>An event study of eleven announcements: the market reacted to when the game would arrive, not to the trailers.</td>
       <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-statsmodels-4B5563?style=flat-square" alt="statsmodels"/><br/><sub><a href="https://github.com/Forero25/gta6-take-two">code</a></sub></td>
     </tr>
+    <tr>
+      <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/anthropic-ipo/"><b>Anthropic's IPO, with data</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
+      <td>$13.9 billion left on the table, more than all US IPOs of any year but 1999, 2000, 2020 and 2021. A Monte Carlo DCF finds the price needs 258% first-year growth; descriptive, with the conflict of interest disclosed.</td>
+      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-SEC%20EDGAR-4B5563?style=flat-square" alt="SEC EDGAR"/> <img src="https://img.shields.io/badge/-Monte%20Carlo-4B5563?style=flat-square" alt="Monte Carlo"/> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/><br/><sub><a href="https://github.com/Forero25/anthropic-ipo">code</a></sub></td>
+    </tr>
   </tbody>
 </table>
 
 #### In progress
 
-- **Anthropic's IPO in context.** What the prospectus says, a Monte Carlo DCF and a reverse DCF, and how the deal compares with a century of US IPOs. <a href="https://github.com/Forero25/anthropic-ipo">Code</a>.
 - **Close elections and contracting.** Does narrowly electing a mayor change how a municipality contracts? A regression discontinuity design.
 
 #### Toolkit
