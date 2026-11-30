@@ -56,8 +56,8 @@ Every project here follows the same rules: public or synthetic data with its lic
     <tr><td colspan="3"><b>Colombian economy and markets</b></td></tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/dollar-news/"><b>Does news move the dollar?</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
-      <td>Ten years of headlines against the exchange rate, with NLP, Diebold-Mariano tests and conformal intervals. News does not beat the market; at one day, only the rate's own history helps.</td>
-      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-NLP-4B5563?style=flat-square" alt="NLP"/> <img src="https://img.shields.io/badge/-statsmodels-4B5563?style=flat-square" alt="statsmodels"/> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/><br/><sub><a href="https://github.com/Forero25/dolar-noticias">code</a></sub></td>
+      <td>348,000 financial-press headlines, word by word and with a multilingual language model, plus ten years of international news. No word survives a multiple-testing correction or a shuffled-date placebo; at one day, only the rate's own history helps.</td>
+      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-NLP-4B5563?style=flat-square" alt="NLP"/> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/><br/><sub><a href="https://github.com/Forero25/dolar-noticias">code</a></sub></td>
     </tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/minimum-wage-inflation/"><b>The 2026 minimum wage and inflation</b></a></td>
