@@ -78,12 +78,12 @@ Every project here follows the same rules: public or synthetic data with its lic
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/premier-league-forecast/"><b>Premier League forecast</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
       <td>A Poisson model evaluated on 1,520 unseen matches, against Elo and Dixon-Coles, that relived 2025-26 week by week. Updated every Tuesday.</td>
-      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-Monte%20Carlo-4B5563?style=flat-square" alt="Monte Carlo"/></td>
+      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-Monte%20Carlo-4B5563?style=flat-square" alt="Monte Carlo"/><br/><sub><a href="https://github.com/Forero25/premier-pronostico">code</a></sub></td>
     </tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/xg-premier-league/"><b>I built an xG model and it lost to StatsBomb</b></a></td>
       <td>An honest benchmark, plus a luck test: over one season, no team's finishing stands out from chance.</td>
-      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/-Monte%20Carlo-4B5563?style=flat-square" alt="Monte Carlo"/></td>
+      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/-Monte%20Carlo-4B5563?style=flat-square" alt="Monte Carlo"/><br/><sub><a href="https://github.com/Forero25/xg-premier-league">code</a></sub></td>
     </tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/arteta/"><b>Is Arteta among the greats?</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
