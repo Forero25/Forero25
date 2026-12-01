@@ -53,6 +53,11 @@ Every project here follows the same rules: public or synthetic data with its lic
       <td>It lives in git as text, every card is checked against the pipeline, and an R model forecasts the next twelve months.</td>
       <td width="22%"><img src="https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxyZWN0IHg9IjMiIHk9IjEyIiB3aWR0aD0iNC41IiBoZWlnaHQ9IjEwIiByeD0iMS4yIi8+PHJlY3QgeD0iOS43NSIgeT0iNyIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIxNSIgcng9IjEuMiIvPjxyZWN0IHg9IjE2LjUiIHk9IjIiIHdpZHRoPSI0LjUiIGhlaWdodD0iMjAiIHJ4PSIxLjIiLz48L3N2Zz4=&logoColor=black" alt="Power BI"/> <img src="https://img.shields.io/badge/-dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/> <img src="https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/> <img src="https://img.shields.io/badge/-Shiny-447099?style=flat-square&logo=posit&logoColor=white" alt="Shiny"/><br/><sub><a href="https://01a1edc2-accd-70ce-9f5b-3c272d3a195f.share.connect.posit.cloud/">app</a> · <a href="https://github.com/Forero25/pronostico-contratacion">code</a></sub></td>
     </tr>
+    <tr>
+      <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/returning-mayors/"><b>Do returning mayors contract differently?</b></a></td>
+      <td>A regression discontinuity on 1,031 close races between a former mayor and a newcomer, with a decade of SECOP I and II. No detectable change in contracting, and a rise in direct awards above 1.5 points is ruled out. Density, balance and placebo checks pass.</td>
+      <td width="22%"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/-rdrobust-4B5563?style=flat-square" alt="rdrobust"/> <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/><br/><sub><a href="https://github.com/Forero25/alcaldes-que-vuelven">code</a></sub></td>
+    </tr>
     <tr><td colspan="3"><b>Colombian economy and markets</b></td></tr>
     <tr>
       <td width="30%"><a href="https://nicolasforero.pages.dev/en/writing/dollar-news/"><b>Does news move the dollar?</b></a> <img src="https://img.shields.io/badge/live-0B1F3A?style=flat-square" alt="Live"/></td>
@@ -113,10 +118,6 @@ Every project here follows the same rules: public or synthetic data with its lic
     </tr>
   </tbody>
 </table>
-
-#### In progress
-
-- **Close elections and contracting.** Does narrowly electing a mayor change how a municipality contracts? A regression discontinuity design.
 
 #### Toolkit
 
